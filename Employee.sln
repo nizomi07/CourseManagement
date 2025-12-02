@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Employee", "Employee\Employee.csproj", "{EF8FCDD1-BC2F-4BA4-818F-7D90A12C7804}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CourseManagement", "CourseManagement", "{852A3FDD-BFA2-4D37-B644-41D0D6F3DD4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourseManagement", "CourseManagement\CourseManagement.csproj", "{A2AD5043-F998-4054-9086-EE8B5541155C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EF8FCDD1-BC2F-4BA4-818F-7D90A12C7804}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF8FCDD1-BC2F-4BA4-818F-7D90A12C7804}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF8FCDD1-BC2F-4BA4-818F-7D90A12C7804}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF8FCDD1-BC2F-4BA4-818F-7D90A12C7804}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2AD5043-F998-4054-9086-EE8B5541155C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2AD5043-F998-4054-9086-EE8B5541155C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2AD5043-F998-4054-9086-EE8B5541155C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2AD5043-F998-4054-9086-EE8B5541155C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A2AD5043-F998-4054-9086-EE8B5541155C} = {852A3FDD-BFA2-4D37-B644-41D0D6F3DD4C}
+	EndGlobalSection
+EndGlobal
